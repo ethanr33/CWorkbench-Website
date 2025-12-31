@@ -1,0 +1,13 @@
+{
+  "name": "cworkbench-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "backend/index.js",
+  "scripts": {
+    "build-frontend": "cd frontend && npm install && npm run build",
+    "build-backend": "cd backend && npm install",
+    "start": "cd backend && node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
